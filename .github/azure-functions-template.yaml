@@ -1,0 +1,12 @@
+# This descriptor drives template package creation in the packaging pipeline.
+schemaVersion: 1
+
+identity: Azure.Functions.Templates.EventHubsDotNet
+description: Create a .NET isolated Azure Functions app that processes Event Hubs messages, with Bicep infrastructure for deployment using azd.
+
+projects:
+  - name: Azure Functions Event Hubs QuickStart (.NET)
+    shortName: functions-quickstart-dotnet-eventhub
+    root: .
+    stack: dotnet
+    language: "C#"
